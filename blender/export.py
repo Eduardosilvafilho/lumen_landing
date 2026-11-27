@@ -105,7 +105,7 @@ def og(render_dir, app_dir):
         d.text((64, y), ln, font=font, fill="#2B1D24")
         y += 68
     small = ImageFont.truetype(FONT, 24)
-    d.text((64, y + 30), "Grátis, no navegador, com fontes oficiais.", font=small, fill="#6B5E64")
+    d.text((64, y + 30), "30 dias grátis. Funciona no navegador.", font=small, fill="#6B5E64")
     img.save(os.path.join(app_dir, "public", "og-lumen.jpg"), "JPEG", quality=88, optimize=True, progressive=True)
 
 
